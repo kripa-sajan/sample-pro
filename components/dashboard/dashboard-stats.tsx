@@ -1,7 +1,7 @@
 "use client"
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { AttendanceStats } from "@/lib/types"
+import { AttendanceStats } from "@/types"
 import { Building2, Clock, Home, Users } from 'lucide-react'
 import { useRouter } from "next/navigation"
 

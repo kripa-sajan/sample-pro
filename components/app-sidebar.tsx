@@ -19,30 +19,7 @@ import {
 import Link from "next/link"
 import Image from "next/image"
 
-const data = {
-  navMain: [
-    {
-      title: "Dashboard",
-      url: "/",
-      icon: BarChart3,
-    },
-    {
-      title: "Employees",
-      url: "/employees",
-      icon: Users,
-    },
-    {
-      title: "Attendance",
-      url: "/attendance",
-      icon: Calendar,
-    },
-    {
-      title: "Settings",
-      url: "/settings",
-      icon: Settings,
-    },
-  ],
-}
+import { navMain } from "@/constants/nav";
 
 export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
   return (
@@ -54,7 +31,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
               <Link href="/">
                 <div className="flex aspect-square size-8 items-center justify-center rounded-lg overflow-hidden">
                   <Image
-                    src="/globe.svg"
+                    src="/EmpSyncAI.jpg"
                     alt="EmpSync AI"
                     width={32}
                     height={32}
@@ -75,7 +52,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
           <SidebarGroupLabel>Navigation</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
-              {data.navMain.map((item) => (
+              {navMain.map((item) => (
                 <SidebarMenuItem key={item.title}>
                   <SidebarMenuButton asChild>
                     <Link href={item.url}>

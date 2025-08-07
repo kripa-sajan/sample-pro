@@ -1,4 +1,4 @@
-import { Employee, EmployeeResponse, AttendanceStats, WeeklyTrend } from './types';
+import { Employee, EmployeeResponse, AttendanceStats, WeeklyTrend } from '@/types';
 import mockData from './mock-data.json';
 
 export const getEmployees = async (): Promise<EmployeeResponse> => {

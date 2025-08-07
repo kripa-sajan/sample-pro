@@ -2,7 +2,7 @@
 
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { Employee } from "@/lib/types"
+import { Employee } from "@/types"
 import { useRouter } from "next/navigation"
 
 interface RecentActivityProps {

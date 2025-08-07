@@ -14,7 +14,7 @@ import { Switch } from "@/components/ui/switch"
 import { ArrowLeft, Save } from 'lucide-react'
 import Link from "next/link"
 import { getEmployee } from "@/lib/mock-api"
-import { Employee } from "@/lib/types"
+import { Employee } from "@/types"
 import { PageHeader } from "@/components/page-header"
 
 export default function EditEmployeePage() {
